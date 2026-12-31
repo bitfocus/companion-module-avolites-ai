@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "avolites-ai",
+	"name": "avolites-ai",
+	"shortname": "ai",
+	"description": "Controls the layers of an Avolites Ai media server over Art-Net",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-avolites-ai.git",
+	"bugs": "https://github.com/bitfocus/companion-module-avolites-ai/issues",
+	"maintainers": [
+		{
+			"name": "Nijs Jonas"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Avolites",
+	"products": ["Ai Server"],
+	"keywords": ["Media server", "Art-Net"]
+}
